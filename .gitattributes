@@ -1,0 +1,4 @@
+# GitHub's language detector does not count headers under include/ as C++,
+# which left the repo showing as "Makefile". This makes the language explicit.
+*.hpp linguist-language=C++
+*.cpp linguist-language=C++
